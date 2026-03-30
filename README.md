@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Matúš
 
-<!--
-**MatusBogdan/MatusBogdan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Working with industrial networking, IoT connectivity, and remote device management.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What I do
+- Industrial routers & cellular connectivity
+- VPN architectures (IPsec, OpenVPN)
+- Troubleshooting real-world deployments
+- Remote device management (DMP, cloud platforms)
+
+---
+
+## 🚀 Focus
+- Reliable and scalable network solutions
+- Automation & API integrations
+- Bridging field deployments with cloud infrastructure
+
+---
+
+## 🧠 Currently exploring
+- Python for automation tools
+- Backend integrations (REST APIs)
+- Improving deployment workflows
+
+---
+
+## 🤝 Let's connect
+- LinkedIn: https://www.linkedin.com/in/mat%C3%BA%C5%A1-bogda%C5%88-5ab890366/
